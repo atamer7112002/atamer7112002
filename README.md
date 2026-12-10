@@ -1,12 +1,12 @@
+Mobile developer in Cairo, currently at RunSoft, shipping Flutter apps for Android and iOS.
+
+I build BayToStay, a booking platform covering 4,000+ tourism units, and Masane3 Online, a B2B marketplace built in a monorepo. Also 2S Sales Hub, a sales companion for 2S Homewear with a live Odoo Online integration, and Centerly, an Arabic-first tutoring platform.
+
+Portfolio and case studies: https://atamer7112002.github.io/flutter_portfolio
+
 ![Banner](banner.png)
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=atamer7112002&base=2094&label=Profile%20views&color=0e75b6&style=flat" alt="atamer7112002" /> </p>
-
-- 🔭 I’m currently working as **Mobile Developer**
-
-- 💬 Ask me about **Flutter,Dart**
-
-- 📫 How to reach me **a.tamer7112002@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
